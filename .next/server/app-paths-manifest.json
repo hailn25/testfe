@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/forgot-password/page": "app/forgot-password/page.js",
+  "/booking/page": "app/booking/page.js",
+  "/login/page": "app/login/page.js",
+  "/cleaner/dashboard/page": "app/cleaner/dashboard/page.js",
+  "/news/[id]/page": "app/news/[id]/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/news/page": "app/news/page.js",
+  "/verify-email/page": "app/verify-email/page.js",
+  "/services/page": "app/services/page.js",
+  "/admin/news/page": "app/admin/news/page.js",
+  "/user/dashboard/page": "app/user/dashboard/page.js",
+  "/user/my-bookings/[id]/page": "app/user/my-bookings/[id]/page.js"
+}

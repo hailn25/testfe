@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/admin/dashboard/page": "/admin/dashboard",
+  "/forgot-password/page": "/forgot-password",
+  "/booking/page": "/booking",
+  "/login/page": "/login",
+  "/cleaner/dashboard/page": "/cleaner/dashboard",
+  "/news/[id]/page": "/news/[id]",
+  "/page": "/",
+  "/register/page": "/register",
+  "/news/page": "/news",
+  "/verify-email/page": "/verify-email",
+  "/services/page": "/services",
+  "/admin/news/page": "/admin/news",
+  "/user/dashboard/page": "/user/dashboard",
+  "/user/my-bookings/[id]/page": "/user/my-bookings/[id]"
+}
